@@ -1,182 +1,97 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:121212,50:B8860B,100:E6C068&height=250&text=NIKESH&fontSize=85&fontColor=E6C068&animation=fadeIn&stroke=E6C068&strokeWidth=1&desc=FULL%20STACK%20.NET%20DEVELOPER&descAlignY=76&descSize=18&descColor=F5F5F5" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:4A3500,70:B8860B,100:FFD700&height=260&section=header&text=NIKESH&fontSize=95&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=F U L L%20 S T A C K%20 D E V E L O P E R&descAlignY=55&descSize=18&descColor=FFFFFF" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1200&color=E6C068&center=true&vCenter=true&width=700&lines=Angular+%26+ASP.NET+Core+Developer;Building+Real+World+Applications;Designing+RESTful+APIs;Exploring+Clean+Architecture;Always+Learning.+Always+Building." />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=25&duration=2500&pause=1000&color=FFD700&center=true&vCenter=true&width=750&height=65&lines=Welcome+To+My+Digital+World;Full+Stack+.NET+Developer;Angular+Developer;ASP.NET+Core+Developer;Building+Real+World+Applications;Turning+Ideas+Into+Reality" />
 
-<br><br>
+<br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=E6C068)](https://github.com/Nikeshrs)
-![Location](https://img.shields.io/badge/Tamil_Nadu,_India-181818?style=for-the-badge&logo=googlemaps&logoColor=E6C068)
-![Status](https://img.shields.io/badge/Open_to_Work-181818?style=for-the-badge&logoColor=E6C068)
-
-<br><br>
-
-![Profile Views](https://komarev.com/ghpvc/?username=Nikeshrs&color=B8860B&style=flat-square&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/Nikeshrs?style=flat-square&color=B8860B&labelColor=181818&logo=github&logoColor=E6C068)
+![Visitors](https://komarev.com/ghpvc/?username=Nikeshrs&color=B8860B&style=for-the-badge&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/Nikeshrs?style=for-the-badge&color=B8860B&labelColor=181818&logo=github&logoColor=FFD700)
+![Status](https://img.shields.io/badge/OPEN_TO_WORK-181818?style=for-the-badge&logoColor=FFD700)
 
 <br><br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:E6C068,100:0D1117&height=2" />
+<img width="100%" src="./assets/divider.svg" />
 
 </div>
 
-<br>
+## ⚡ About Me
 
-## 01 — About Me
+<img align="right" width="200" src="https://github.com/Nikeshrs.png" />
 
-<img align="right" width="180" src="https://github.com/Nikeshrs.png" />
+### Hey, I'm Nikesh 👋
 
-I'm **Nikesh**, a Full Stack .NET Developer based in Tamil Nadu, India.
+A Full Stack .NET Developer passionate about turning complex problems into practical software solutions.
 
-I specialise in building modern web applications using Angular, ASP.NET Core and Microsoft SQL Server.
-
-I'm passionate about developing scalable applications, designing RESTful APIs and writing clean, maintainable code.
-
-I enjoy transforming ideas into practical software solutions while continuously exploring new technologies.
+- 🎓 BE Electronics & Communication Engineering
+- 🎓 Master of Business Administration
+- 💻 Angular & ASP.NET Core Developer
+- 🚘 Building a Vehicle Fleet Management System
+- 🌱 Exploring Cloud Computing & Clean Architecture
+- 🎯 Open to Software Development Opportunities
+- 📍 Tamil Nadu, India
 
 <br clear="both">
 
-<br>
+<div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=E6C068&center=true&vCenter=true&width=650&lines=Writing+Clean+Code...;Designing+RESTful+APIs...;Building+Responsive+Interfaces...;Connecting+Databases...;Learning+Something+New+Every+Day..." />
 
-### 🎓 Education
+</div>
 
-**Bachelor of Engineering**
+<img width="100%" src="./assets/divider.svg" />
 
-Electronics and Communication Engineering
-
-**Master of Business Administration**
-
-Business Administration
-
-</td>
-
-<td width="50%" valign="top">
-
-### 💻 Core Expertise
-
-- Full Stack Development
-- RESTful API Development
-- Database Management
-- Authentication & Authorization
-- Responsive Web Design
-- Object-Oriented Programming
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🚀 Currently Building
-
-**Vehicle Fleet Management System**
-
-A collaborative full-stack application for vehicle management and fleet operations.
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🌱 Currently Exploring
-
-- Clean Architecture
-- Azure Cloud Deployment
-- Backend Development
-- Advanced Git Workflows
-- Software Design Principles
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:E6C068,100:0D1117&height=2" />
-
-<br>
-
-## 02 — Developer Profile
+## 👨‍💻 Developer Console
 
 ```typescript
 const nikesh = {
-
     name: "Nikesh",
-
-    location: "Tamil Nadu, India",
-
     role: "Full Stack .NET Developer",
+    location: "India",
 
-    education: [
-        "BE - Electronics and Communication",
-        "MBA"
-    ],
+    languages: ["C#", "TypeScript", "JavaScript", "SQL"],
 
-    languages: [
-        "C#",
-        "TypeScript",
-        "JavaScript",
-        "SQL"
-    ],
-
-    frontend: [
-        "Angular",
-        "HTML5",
-        "CSS3",
-        "Bootstrap"
-    ],
+    frontend: ["Angular", "HTML", "CSS", "Bootstrap"],
 
     backend: [
-        "ASP.NET Core Web API",
+        "ASP.NET Core",
         "Entity Framework Core",
-        "LINQ",
+        "REST API",
         "JWT",
-        "AutoMapper"
+        "LINQ"
     ],
 
     database: "Microsoft SQL Server",
 
-    architecture: "Clean Architecture",
+    tools: ["Git", "GitHub", "Postman", "Jira"],
 
-    currentProject: "Vehicle Fleet Management System",
+    currentlyBuilding: "Vehicle Fleet Management",
+
+    currentlyLearning: [
+        "Azure",
+        "Clean Architecture"
+    ],
 
     openToWork: true
-
 };
 ```
 
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:E6C068,100:0D1117&height=2" />
-
-<br>
-
-## 03 — Technology Stack
+<img width="100%" src="./assets/divider.svg" />
 
 <div align="center">
 
-### FRONTEND DEVELOPMENT
+## ⚙️ Technology Stack
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&duration=2000&pause=1000&color=FFD700&center=true&vCenter=true&width=500&lines=FRONTEND+DEVELOPMENT;DESIGNING+USER+EXPERIENCES" />
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,bootstrap&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,bootstrap&theme=dark" />
 
 <br><br>
 
-![HTML](https://img.shields.io/badge/HTML5-181818?style=for-the-badge&logo=html5&logoColor=E6C068)
-![CSS](https://img.shields.io/badge/CSS3-181818?style=for-the-badge&logo=css&logoColor=E6C068)
-![JS](https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript&logoColor=E6C068)
-![TS](https://img.shields.io/badge/TypeScript-181818?style=for-the-badge&logo=typescript&logoColor=E6C068)
-![Angular](https://img.shields.io/badge/Angular-181818?style=for-the-badge&logo=angular&logoColor=E6C068)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-181818?style=for-the-badge&logo=bootstrap&logoColor=E6C068)
-
-<br>
-
-### BACKEND DEVELOPMENT
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&duration=2000&pause=1000&color=FFD700&center=true&vCenter=true&width=500&lines=BACKEND+DEVELOPMENT;BUILDING+POWERFUL+APIS" />
 
 <br>
 
@@ -184,27 +99,24 @@ const nikesh = {
 
 <br><br>
 
-![CSharp](https://img.shields.io/badge/C%23-181818?style=for-the-badge&logo=dotnet&logoColor=E6C068)
-![NET](https://img.shields.io/badge/ASP.NET_Core-181818?style=for-the-badge&logo=dotnet&logoColor=E6C068)
-![EF](https://img.shields.io/badge/Entity_Framework-181818?style=for-the-badge&logo=dotnet&logoColor=E6C068)
-![API](https://img.shields.io/badge/REST_API-181818?style=for-the-badge&logo=postman&logoColor=E6C068)
-![JWT](https://img.shields.io/badge/JWT-181818?style=for-the-badge&logo=jsonwebtokens&logoColor=E6C068)
+![NET](https://img.shields.io/badge/ASP.NET_CORE-181818?style=for-the-badge&logo=dotnet&logoColor=FFD700)
+![EF](https://img.shields.io/badge/EF_CORE-181818?style=for-the-badge&logo=dotnet&logoColor=FFD700)
+![JWT](https://img.shields.io/badge/JWT-181818?style=for-the-badge&logo=jsonwebtokens&logoColor=FFD700)
+![API](https://img.shields.io/badge/REST_API-181818?style=for-the-badge&logo=postman&logoColor=FFD700)
 ![LINQ](https://img.shields.io/badge/LINQ-181818?style=for-the-badge)
-![AutoMapper](https://img.shields.io/badge/AutoMapper-181818?style=for-the-badge)
 
 <br>
 
-### DATABASE MANAGEMENT
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&duration=2000&pause=1000&color=FFD700&center=true&vCenter=true&width=500&lines=DATABASE+MANAGEMENT;MANAGING+RELATIONAL+DATA" />
 
 <br>
 
-![SQL](https://img.shields.io/badge/Microsoft_SQL_Server-181818?style=for-the-badge&logoColor=E6C068)
+![SQL](https://img.shields.io/badge/MICROSOFT_SQL_SERVER-181818?style=for-the-badge)
 ![SSMS](https://img.shields.io/badge/SSMS-181818?style=for-the-badge)
-![Database](https://img.shields.io/badge/Relational_Database-181818?style=for-the-badge)
 
 <br>
 
-### DEVELOPMENT TOOLS
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&duration=2000&pause=1000&color=FFD700&center=true&vCenter=true&width=500&lines=DEVELOPMENT+TOOLS;MY+DAILY+WORKSPACE" />
 
 <br>
 
@@ -212,22 +124,11 @@ const nikesh = {
 
 <br><br>
 
-![Git](https://img.shields.io/badge/Git-181818?style=for-the-badge&logo=git&logoColor=E6C068)
-![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=E6C068)
-![VSCode](https://img.shields.io/badge/VS_Code-181818?style=for-the-badge&logoColor=E6C068)
-![VisualStudio](https://img.shields.io/badge/Visual_Studio-181818?style=for-the-badge)
-![Postman](https://img.shields.io/badge/Postman-181818?style=for-the-badge&logo=postman&logoColor=E6C068)
-![Jira](https://img.shields.io/badge/Jira-181818?style=for-the-badge&logo=jira&logoColor=E6C068)
-
-<br>
-
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:E6C068,100:0D1117&height=2" />
+<img width="100%" src="./assets/divider.svg" />
 
-<br>
-
-## 04 — Featured Projects
+## 🚀 Featured Projects
 
 <table>
 <tr>
@@ -235,45 +136,31 @@ const nikesh = {
 
 ### 🎓 School HRM System
 
-A full-stack school management application with role-based access for administrators, faculty and students.
+Full-stack school administration and attendance management.
 
-**Key Features**
-
-- JWT Authentication
-- Role-based Authorization
+- Role-based Authentication
 - Student Management
 - Faculty Management
 - Attendance Tracking
-- Profile Management
+- JWT Authorization
 
-<br>
-
-![Angular](https://img.shields.io/badge/Angular-181818?style=flat-square&logo=angular&logoColor=E6C068)
-![NET](https://img.shields.io/badge/.NET-181818?style=flat-square&logo=dotnet&logoColor=E6C068)
-![SQL](https://img.shields.io/badge/SQL_Server-181818?style=flat-square)
+![Angular](https://img.shields.io/badge/Angular-181818?style=flat-square&logo=angular&logoColor=FFD700)
+![NET](https://img.shields.io/badge/.NET-181818?style=flat-square&logo=dotnet&logoColor=FFD700)
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🚘 Vehicle Fleet Management
+### 🚘 Fleet Management System
 
-A collaborative full-stack project designed to manage vehicles and fleet operations.
-
-**Project Focus**
+Collaborative vehicle management application.
 
 - Vehicle Management
 - Driver Management
 - Maintenance Tracking
 - Fleet Operations
-- Team Collaboration
-- GitHub Workflow
 
-<br>
-
-![Angular](https://img.shields.io/badge/Angular-181818?style=flat-square&logo=angular&logoColor=E6C068)
-![NET](https://img.shields.io/badge/.NET-181818?style=flat-square&logo=dotnet&logoColor=E6C068)
-![Status](https://img.shields.io/badge/In_Development-B8860B?style=flat-square)
+![Progress](https://img.shields.io/badge/IN_DEVELOPMENT-B8860B?style=flat-square)
 
 </td>
 </tr>
@@ -283,21 +170,14 @@ A collaborative full-stack project designed to manage vehicles and fleet operati
 
 ### 🏨 Hotel Management System
 
-A web application featuring user authentication and management functionality.
-
-**Key Features**
+Web application with authentication and management features.
 
 - User Registration
-- Login Authentication
-- JWT Integration
+- JWT Authentication
 - Dashboard
 - CRUD Operations
 
-<br>
-
-![Angular](https://img.shields.io/badge/Angular-181818?style=flat-square&logo=angular&logoColor=E6C068)
-![NET](https://img.shields.io/badge/.NET-181818?style=flat-square&logo=dotnet&logoColor=E6C068)
-![JWT](https://img.shields.io/badge/JWT-181818?style=flat-square)
+`Angular` `.NET` `SQL Server`
 
 </td>
 
@@ -305,127 +185,71 @@ A web application featuring user authentication and management functionality.
 
 ### 📚 Book Management System
 
-A relational database application for managing authors and their associated books.
-
-**Key Features**
+Book and author management application.
 
 - Author Management
 - Book Management
-- One-to-Many Relationships
+- Entity Relationships
 - REST API Integration
-- Dynamic Forms
 
-<br>
-
-![NET](https://img.shields.io/badge/.NET-181818?style=flat-square&logo=dotnet&logoColor=E6C068)
-![EF](https://img.shields.io/badge/EF_Core-181818?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL_Server-181818?style=flat-square)
+`Angular` `EF Core` `SQL Server`
 
 </td>
 </tr>
 </table>
 
-<br>
-
 <div align="center">
 
-[![Repositories](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-B8860B?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/Nikeshrs?tab=repositories)
+[![Projects](https://img.shields.io/badge/EXPLORE_MY_PROJECTS-B8860B?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/Nikeshrs?tab=repositories)
 
 </div>
 
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:E6C068,100:0D1117&height=2" />
-
-<br>
-
-## 05 — GitHub Analytics
+<img width="100%" src="./assets/divider.svg" />
 
 <div align="center">
 
-<br>
+## 📊 GitHub Analytics
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nikeshrs&show_icons=true&bg_color=0D1117&title_color=E6C068&text_color=F5F5F5&icon_color=E6C068&border_color=B8860B&border_radius=12" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nikeshrs&show_icons=true&bg_color=0D1117&title_color=FFD700&text_color=FFFFFF&icon_color=FFD700&border_color=B8860B&border_radius=15" />
 
-<img width="43%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nikeshrs&layout=compact&bg_color=0D1117&title_color=E6C068&text_color=F5F5F5&border_color=B8860B&border_radius=12" />
-
-<br><br>
-
-### CONTRIBUTION STREAK
-
-<br>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=Nikeshrs&background=0D1117&border=B8860B&stroke=30363D&ring=E6C068&fire=E6C068&currStreakNum=F5F5F5&sideNums=F5F5F5&currStreakLabel=E6C068&sideLabels=E6C068&dates=A1A1AA&border_radius=12" />
+<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nikeshrs&layout=compact&bg_color=0D1117&title_color=FFD700&text_color=FFFFFF&border_color=B8860B&border_radius=15" />
 
 <br><br>
 
-### ACTIVITY OVERVIEW
+## 🔥 Coding Streak
 
-<br>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nikeshrs&bg_color=0D1117&color=E6C068&line=E6C068&point=FFFFFF&area=true&area_color=B8860B&hide_border=true&hide_title=true&radius=12" />
-
-</div>
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:E6C068,100:0D1117&height=2" />
-
-<br>
-
-## 06 — Learning Roadmap
-
-| Technology | Status |
-|:---|:---|
-| HTML, CSS & JavaScript | ✅ Practised |
-| TypeScript & Angular | ✅ Practised |
-| C# & Object-Oriented Programming | ✅ Practised |
-| ASP.NET Core Web API | ✅ Practised |
-| Entity Framework Core | ✅ Practised |
-| Microsoft SQL Server | ✅ Practised |
-| JWT Authentication | ✅ Practised |
-| Git & GitHub | ✅ Practised |
-| Advanced Clean Architecture | 🟡 Learning |
-| Azure Cloud Deployment | 🟡 Learning |
-| Microservices | ⚪ Planned |
-| Docker & CI/CD | ⚪ Planned |
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:E6C068,100:0D1117&height=2" />
-
-<br>
-
-## 07 — Let's Connect
-
-<div align="center">
-
-I'm currently open to opportunities in software development.
-
-**Full Stack Developer · Angular Developer · .NET Developer**
-
-<br>
-
-[![GitHub](https://img.shields.io/badge/GITHUB-181818?style=for-the-badge&logo=github&logoColor=E6C068)](https://github.com/Nikeshrs)
-
-[![Repositories](https://img.shields.io/badge/VIEW_MY_WORK-181818?style=for-the-badge&logo=github&logoColor=E6C068)](https://github.com/Nikeshrs?tab=repositories)
+<img width="80%" src="https://streak-stats.demolab.com?user=Nikeshrs&background=0D1117&border=B8860B&stroke=30363D&ring=FFD700&fire=FF9900&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFD700&sideLabels=FFD700&dates=AAAAAA&border_radius=15" />
 
 <br><br>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:E6C068,100:0D1117&height=2" />
+## 📈 Contribution Activity
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nikeshrs&bg_color=0D1117&color=FFD700&line=FFD700&point=FFFFFF&area=true&area_color=B8860B&hide_border=true&hide_title=true" />
 
 <br>
 
-### "Simplicity in design. Precision in code."
+<img width="100%" src="./assets/divider.svg" />
 
-<br>
+## 🐍 Contribution Snake
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1500&color=E6C068&center=true&vCenter=true&width=600&lines=Thank+you+for+visiting+my+profile.;Let's+build+something+meaningful.;Keep+Learning.+Keep+Building." />
+<img width="100%" src="https://raw.githubusercontent.com/Nikeshrs/Nikeshrs/output/github-snake.svg" />
+
+<br><br>
+
+<img width="100%" src="./assets/divider.svg" />
+
+## 🤝 Let's Connect
+
+[![GitHub](https://img.shields.io/badge/GITHUB-181818?style=for-the-badge&logo=github&logoColor=FFD700)](https://github.com/Nikeshrs)
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=20&duration=2500&pause=1200&color=FFD700&center=true&vCenter=true&width=650&lines=Thanks+For+Visiting!;Let's+Build+Something+Amazing;Code.+Create.+Innovate.;The+Journey+Continues..." />
 
 <br>
 
 <sub>DESIGNED BY NIKESH • FULL STACK DEVELOPER</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:B8860B,100:E6C068&height=130&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:B8860B,100:FFD700&height=160&section=footer" />
 
 </div>
