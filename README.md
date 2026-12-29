@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:4A3500,70:B8860B,100:FFD700&height=260&section=header&text=NIKESH&fontSize=95&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=F U L L%20 S T A C K%20 D E V E L O P E R&descAlignY=55&descSize=18&descColor=FFFFFF" />
+<img width="100%" src="E:\download\Charcoal blazer professional headshot (1).png" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=25&duration=2500&pause=1000&color=FFD700&center=true&vCenter=true&width=750&height=65&lines=Welcome+To+My+Digital+World;Full+Stack+.NET+Developer;Angular+Developer;ASP.NET+Core+Developer;Building+Real+World+Applications;Turning+Ideas+Into+Reality" />
 
